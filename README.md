@@ -30,13 +30,22 @@ Instead, prove you cracked it without spoiling it for everyone else:
    ```bash
    printf '%s' "YOUR-BOUNTY-CODE" | sha256sum
    ```
-2. Open a **GitHub Issue** in this repo titled `SOLVED: <your_handle>` containing your personal commit hash:
+2. Compute your personal commit hash using your **exact GitHub username** (the account opening the issue, case-sensitive):
    ```bash
-   printf '%s' "<your_handle>:<BOUNTY_CODE>" | sha256sum
+   printf '%s' "<github_username>:<BOUNTY_CODE>" | sha256sum
    ```
-   (Use your X handle with `@`, e.g. `@username`, or your GitHub username.)
+3. Open a **GitHub Issue** in this repo using this exact format:
+   - **Title:** `SOLVED: <github_username>`
+   - **Body:**
+     ```text
+     Hash: <your_64_char_sha256>
+     Contact: X @your_handle (preferred) or Telegram @your_handle
+     ```
+   (Do not post your wallet address in the public issue. Your wallet address for the $50 USDC/USDT/SOL payout will be collected privately via DM after hash verification.)
 
-- **First valid commit** wins **$50 in crypto** (USDC/USDT/SOL - payout address collected privately after hash verification).
+## Rules & Payout
+
+- **First valid commit** wins **$50 in crypto** (USDC/USDT/SOL). The winner (X `@handle` if provided, or GitHub profile + issue link) and the payout transaction hash will be posted publicly as proof.
 - **Every valid solver within 24 hours** gets listed on the Hall of Fame leaderboard when the full solution and unredacted manifesto are revealed after 24 hours.
 
 No hints. Good luck.
