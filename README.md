@@ -49,3 +49,9 @@ Instead, prove you cracked it without spoiling it for everyone else:
 - **Every valid solver within 24 hours** gets listed on the Hall of Fame leaderboard when the full solution and unredacted manifesto are revealed after 24 hours.
 
 No hints. Good luck.
+
+## Winner
+
+**[@ArseniyVarlamov](https://github.com/ArseniyVarlamov)** - [issue #1](https://github.com/alesha-pro/video-memory-ctf/issues/1), first valid commit at 2026-12-09 17:35 UTC. Contact: Telegram @tasoga.
+
+The $50 payout transaction hash will be posted here once the payout is sent.
